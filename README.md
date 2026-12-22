@@ -10,7 +10,7 @@
 <h4>
     <a href="https://www.youtube.com/watch?v=KgujtE1zDqk">View Demo</a>
   <span> · </span>
-    <a href="(https://cad.onshape.com/documents/2a44a4c947eeb41d6c9d16aa/w/670d5bf5b7f936a3d41257d2/e/6d6bc7e2868354ec2e260599?renderMode=0&uiState=6b29be4f4cf4d9d162cc0f59)">CAD Model</a>
+    <a href="[(https://cad.onshape.com/documents/2a44a4c947eeb41d6c9d16aa/w/670d5bf5b7f936a3d41257d2/e/6d6bc7e2868354ec2e260599?renderMode=0&uiState=6b29be4f4cf4d9d162cc0f59)](https://cad.onshape.com/documents/2a44a4c947eeb41d6c9d16aa/w/670d5bf5b7f936a3d41257d2/e/6d6bc7e2868354ec2e260599?renderMode=0&uiState=6b29bed66e17df55b74ebee0)">CAD Model</a>
   </h4>
 </div>
 
